@@ -1,0 +1,22 @@
+{
+  "name": "bankr-x402-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "workspaces": ["x402/clean-read"],
+  "scripts": {
+    "build": "tsc",
+    "prepare:deploy": "node scripts/prepare-deploy.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-local.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/turndown": "^5.0.5",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "esbuild": "^0.28.1",
+    "typescript": "^5.9.0"
+  }
+}

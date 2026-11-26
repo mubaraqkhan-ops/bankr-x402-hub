@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.bankr-deploy/
+.env
+.env.*
+!.env.example
+*.log
